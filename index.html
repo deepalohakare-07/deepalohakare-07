@@ -1,0 +1,586 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Portfolio of Deepa Lohakare - Cloud Data Engineer and Data Analyst">
+  <title>Deepa Lohakare | Portfolio</title>
+
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: #0b1120;
+      color: #e5e7eb;
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: #111827;
+      border-bottom: 1px solid #263449;
+    }
+
+    nav {
+      min-height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: #38bdf8;
+      font-size: 22px;
+      font-weight: bold;
+    }
+
+    nav ul {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+      list-style: none;
+    }
+
+    nav a:hover {
+      color: #38bdf8;
+    }
+
+    .hero {
+      min-height: 520px;
+      display: flex;
+      align-items: center;
+      padding: 90px 0;
+      background: linear-gradient(135deg, #111827, #102c42);
+    }
+
+    .hero-content {
+      max-width: 750px;
+    }
+
+    .eyebrow {
+      color: #38bdf8;
+      font-weight: bold;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+    }
+
+    h1 {
+      font-size: clamp(38px, 7vw, 65px);
+      line-height: 1.15;
+      margin: 15px 0;
+      color: #ffffff;
+    }
+
+    .hero h2 {
+      color: #38bdf8;
+      font-size: clamp(20px, 3vw, 28px);
+      margin-bottom: 20px;
+    }
+
+    .hero p {
+      color: #cbd5e1;
+      max-width: 680px;
+      font-size: 17px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+      margin-top: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 22px;
+      border-radius: 7px;
+      background: #0284c7;
+      color: white;
+      font-weight: bold;
+      transition: 0.2s;
+    }
+
+    .btn:hover {
+      background: #0369a1;
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 1px solid #38bdf8;
+      color: #38bdf8;
+    }
+
+    .btn-outline:hover {
+      background: #12334a;
+    }
+
+    section {
+      padding: 75px 0;
+    }
+
+    .section-title {
+      color: #ffffff;
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .section-line {
+      width: 65px;
+      height: 4px;
+      background: #38bdf8;
+      border-radius: 5px;
+      margin-bottom: 30px;
+    }
+
+    .about-text {
+      color: #cbd5e1;
+      max-width: 900px;
+    }
+
+    .skills-grid,
+    .project-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 18px;
+    }
+
+    .card {
+      background: #172235;
+      border: 1px solid #29384d;
+      border-radius: 12px;
+      padding: 22px;
+      transition: 0.2s;
+    }
+
+    .card:hover {
+      border-color: #38bdf8;
+      transform: translateY(-4px);
+    }
+
+    .card h3 {
+      color: #38bdf8;
+      margin-bottom: 12px;
+    }
+
+    .card p,
+    .card li {
+      color: #cbd5e1;
+    }
+
+    .card ul {
+      padding-left: 20px;
+    }
+
+    .timeline {
+      border-left: 3px solid #38bdf8;
+      padding-left: 25px;
+      margin-left: 8px;
+    }
+
+    .job {
+      position: relative;
+      margin-bottom: 35px;
+      background: #172235;
+      border: 1px solid #29384d;
+      border-radius: 12px;
+      padding: 24px;
+    }
+
+    .job::before {
+      content: "";
+      position: absolute;
+      left: -35px;
+      top: 28px;
+      width: 15px;
+      height: 15px;
+      background: #38bdf8;
+      border-radius: 50%;
+    }
+
+    .job h3 {
+      color: #38bdf8;
+    }
+
+    .job .date {
+      color: #94a3b8;
+      font-size: 14px;
+      margin: 5px 0 12px;
+    }
+
+    .job ul {
+      padding-left: 20px;
+      color: #cbd5e1;
+    }
+
+    .project-link {
+      display: inline-block;
+      margin-top: 15px;
+      color: #38bdf8;
+      font-weight: bold;
+    }
+
+    .contact-card {
+      background: #172235;
+      border: 1px solid #29384d;
+      border-radius: 12px;
+      padding: 28px;
+      max-width: 700px;
+    }
+
+    .contact-card p {
+      margin: 12px 0;
+      color: #cbd5e1;
+      overflow-wrap: anywhere;
+    }
+
+    footer {
+      text-align: center;
+      padding: 25px;
+      background: #111827;
+      color: #94a3b8;
+      border-top: 1px solid #263449;
+    }
+
+    @media (max-width: 700px) {
+      nav {
+        padding: 15px 0;
+        align-items: flex-start;
+        flex-direction: column;
+      }
+
+      nav ul {
+        gap: 12px;
+        font-size: 14px;
+      }
+
+      .hero {
+        min-height: auto;
+        padding: 70px 0;
+      }
+
+      section {
+        padding: 55px 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <!-- NAVIGATION -->
+  <header>
+    <div class="container">
+      <nav>
+        <a class="logo" href="#home">Deepa Lohakare</a>
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- HOME -->
+  <section class="hero" id="home">
+    <div class="container">
+      <div class="hero-content">
+        <p class="eyebrow">Welcome to my portfolio</p>
+
+        <h1>Hi, I'm Deepa Lohakare</h1>
+
+        <h2>Cloud Data Engineer | Data Analyst</h2>
+
+        <p>
+          I have 4 years of experience in cloud data engineering,
+          data analytics, ETL development, data quality and
+          data governance. I enjoy building reliable data solutions
+          and transforming data into meaningful business insights.
+        </p>
+
+        <div class="buttons">
+          <a class="btn" href="#projects">Explore My Work</a>
+          <a class="btn btn-outline"
+             href="mailto:deepalohakare50@gmail.com">
+            Contact Me
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="container">
+      <h2 class="section-title">About Me</h2>
+      <div class="section-line"></div>
+
+      <p class="about-text">
+        I am a results-driven Cloud Data Engineer and Data Analyst
+        with experience working with AWS services, SQL, Snowflake,
+        Databricks, Python, Power BI and Tableau.
+
+        <br><br>
+
+        My experience includes developing ETL pipelines, optimizing
+        analytical queries, building dashboards, validating data
+        quality and supporting data governance and compliance.
+
+        <br><br>
+
+        I have worked across domains including E-commerce,
+        Healthcare, SaaS, Fintech, Insurance and BFSI.
+        I enjoy collaborating with teams to solve business problems
+        through data.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS -->
+  <section id="skills">
+    <div class="container">
+      <h2 class="section-title">My Skills</h2>
+      <div class="section-line"></div>
+
+      <div class="skills-grid">
+
+        <div class="card">
+          <h3>Cloud & AWS</h3>
+          <p>AWS Glue, S3, Lambda, Athena, Redshift, DynamoDB, CloudWatch</p>
+        </div>
+
+        <div class="card">
+          <h3>Data Engineering</h3>
+          <p>ETL / ELT, Data Lakes, Data Warehousing, Snowflake, Databricks, PySpark</p>
+        </div>
+
+        <div class="card">
+          <h3>Programming & Database</h3>
+          <p>Python, Advanced SQL, NoSQL, MySQL, AWS RDS</p>
+        </div>
+
+        <div class="card">
+          <h3>Business Intelligence</h3>
+          <p>Power BI, Tableau, KPI Dashboards, Data Visualization</p>
+        </div>
+
+        <div class="card">
+          <h3>Data Governance</h3>
+          <p>Data Quality, Data Lineage, Metadata Management, Retention Policies</p>
+        </div>
+
+        <div class="card">
+          <h3>Security & Compliance</h3>
+          <p>IAM, MFA, KMS, SSE-S3, GDPR, HIPAA, ISO 27001</p>
+        </div>
+
+        <div class="card">
+          <h3>Tools & Methodologies</h3>
+          <p>Git, GitHub, JIRA, Agile, SDLC, STLC</p>
+        </div>
+
+        <div class="card">
+          <h3>Professional Skills</h3>
+          <p>Analytical Thinking, Collaboration, Process Optimization, Risk Analysis</p>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section id="experience">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <div class="section-line"></div>
+
+      <div class="timeline">
+
+        <div class="job">
+          <h3>Data Engineer / Cloud Data Engineer</h3>
+          <p><strong>Foretell Pvt. Ltd. | Bangalore</strong></p>
+          <p class="date">August 2022 – Present</p>
+
+          <ul>
+            <li>Designed secure ETL pipelines using AWS Glue, Lambda and S3.</li>
+            <li>Developed Athena and Redshift queries, improving reporting efficiency by 30%.</li>
+            <li>Built data validation frameworks to improve data accuracy.</li>
+            <li>Managed IAM roles, MFA and encryption policies.</li>
+            <li>Integrated AWS datasets with Power BI and Tableau dashboards.</li>
+            <li>Supported ISO 27001 and GDPR-aligned data retention policies.</li>
+            <li>Used Databricks and Snowflake for data transformation and rule enforcement.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Functional Tester / Data Quality Engineer</h3>
+          <p class="date">January 2021 – July 2023</p>
+
+          <ul>
+            <li>Conducted functional, regression and database testing.</li>
+            <li>Participated in SDLC and STLC activities.</li>
+            <li>Validated SQL queries and stored procedures using MySQL and AWS RDS.</li>
+            <li>Worked with developers and data teams on bug tracking and validation.</li>
+            <li>Created Power BI and Tableau reports for data anomalies and validation metrics.</li>
+          </ul>
+        </div>
+
+        <div class="job">
+          <h3>Site Engineer</h3>
+          <p><strong>B. P. Somkuwar Contractor</strong></p>
+          <p class="date">November 2015 – December 2020</p>
+
+          <ul>
+            <li>Supervised on-site execution and safety standards.</li>
+            <li>Maintained inspection logs and quality documentation.</li>
+          </ul>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- PROJECTS -->
+  <section id="projects">
+    <div class="container">
+      <h2 class="section-title">Projects & Work</h2>
+      <div class="section-line"></div>
+
+      <div class="project-grid">
+
+        <div class="card">
+          <h3>AWS Data Engineering</h3>
+          <p>
+            Experience designing secure ETL pipelines using
+            AWS Glue, Lambda and S3, with analytical reporting
+            through Athena and Redshift.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Data Governance & Compliance</h3>
+          <p>
+            Work involving data validation, IAM access controls,
+            encryption, retention policies and compliance
+            monitoring.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Retail Performance & Inventory Analysis</h3>
+          <p>
+            An analytics case study focused on retail sales,
+            inventory, stock allocation, sell-through and
+            business performance metrics.
+          </p>
+        </div>
+
+        <div class="card">
+          <h3>Data Analytics & BI Reporting</h3>
+          <p>
+            Experience creating Power BI and Tableau dashboards
+            to monitor KPIs, anomalies, SLA breaches and
+            business performance.
+          </p>
+        </div>
+
+      </div>
+
+      <div class="buttons">
+        <a class="btn" target="_blank"
+           href="https://github.com/deepalohakare-07">
+          Visit My GitHub Profile
+        </a>
+
+        <a class="btn btn-outline" target="_blank"
+           href="https://github.com/deepalohakare-07/deepalohakare-07">
+          View My Repository
+        </a>
+      </div>
+    </div>
+  </section>
+
+  <!-- EDUCATION -->
+  <section id="education">
+    <div class="container">
+      <h2 class="section-title">Education</h2>
+      <div class="section-line"></div>
+
+      <div class="card">
+        <h3>Bachelor of Engineering – Information Technology</h3>
+        <p>Nagpur University | 2014</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <div class="container">
+      <h2 class="section-title">Contact Me</h2>
+      <div class="section-line"></div>
+
+      <div class="contact-card">
+        <p><strong>Name:</strong> Deepa Lohakare</p>
+
+        <p>
+          <strong>Email:</strong>
+          <a href="mailto:deepalohakare50@gmail.com">
+            deepalohakare50@gmail.com
+          </a>
+        </p>
+
+        <p><strong>Phone:</strong> +91 9979914947</p>
+
+        <p><strong>Location:</strong> Bangalore, India</p>
+
+        <p>
+          <strong>GitHub:</strong>
+          <a target="_blank"
+             href="https://github.com/deepalohakare-07">
+            github.com/deepalohakare-07
+          </a>
+        </p>
+
+        <div class="buttons">
+          <a class="btn" href="mailto:deepalohakare50@gmail.com">
+            Send Me an Email
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer>
+    <p>© 2026 Deepa Lohakare | Personal Portfolio</p>
+    <p>Cloud Data Engineer | Data Analyst</p>
+  </footer>
+
+</body>
+</html>
