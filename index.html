@@ -77,6 +77,39 @@
     .hero-content {
       max-width: 750px;
     }
+    .hero-layout {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+}
+
+.profile-photo {
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  object-fit: cover;
+  object-position: center;
+  border: 5px solid #38bdf8;
+  box-shadow: 0 0 25px rgba(56, 189, 248, 0.25);
+  flex-shrink: 0;
+}
+
+@media (max-width: 700px) {
+  .hero-layout {
+    flex-direction: column-reverse;
+    text-align: center;
+  }
+
+  .profile-photo {
+    width: 210px;
+    height: 210px;
+  }
+
+  .buttons {
+    justify-content: center;
+  }
+}
 
     .eyebrow {
       color: #38bdf8;
@@ -308,32 +341,41 @@
   </header>
 
   <!-- HOME -->
-  <section class="hero" id="home">
-    <div class="container">
-      <div class="hero-content">
-        <p class="eyebrow">Welcome to my portfolio</p>
+<section class="hero" id="home">
+  <div class="container hero-layout">
 
-        <h1>Hi, I'm Deepa Lohakare</h1>
+    <div class="hero-content">
+      <p class="eyebrow">Welcome to my portfolio</p>
 
-        <h2>Cloud Data Engineer | Data Analyst</h2>
+      <h1>Hi, I'm Deepa Lohakare</h1>
 
-        <p>
-          I have 4 years of experience in cloud data engineering,
-          data analytics, ETL development, data quality and
-          data governance. I enjoy building reliable data solutions
-          and transforming data into meaningful business insights.
-        </p>
+      <h2>Cloud Data Engineer | Data Analyst</h2>
 
-        <div class="buttons">
-          <a class="btn" href="#projects">Explore My Work</a>
-          <a class="btn btn-outline"
-             href="mailto:deepalohakare50@gmail.com">
-            Contact Me
-          </a>
-        </div>
+      <p>
+        I have 4 years of experience in cloud data engineering,
+        data analytics, ETL development, data quality and
+        data governance. I enjoy building reliable data solutions
+        and transforming data into meaningful business insights.
+      </p>
+
+      <div class="buttons">
+        <a class="btn" href="#projects">Explore My Work</a>
+
+        <a class="btn btn-outline"
+           href="mailto:deepalohakare50@gmail.com">
+          Contact Me
+        </a>
       </div>
     </div>
-  </section>
+
+    <img
+      src="deepa-photo.webp"
+      alt="Deepa Lohakare - Cloud Data Engineer and Data Analyst"
+      class="profile-photo"
+    >
+
+  </div>
+</section>
 
   <!-- ABOUT -->
   <section id="about">
